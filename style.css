@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(58, 51, 58);
+  font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.login-section {
+
+  font: 1em sans-serif;
+
+
+}
+
+
+
+@media (max-width:1200px) {
+
+  .mobile-app {
+    display: none;
+  }
+
+  .logo img {
+
+    margin-bottom: 30%;
+
+  }
+
+  .media {
+    max-width: 100%;
+    margin: auto;
+  }
+
+ 
+
+}
+
+.form-container {
+  
+  width: 300px;
+  height: 400px;
+  position: relative;
+  /* text-align: center; */
+  padding: 20px 0;
+  margin: auto;
+  border-radius: 10px;
+
+}
+
+.form-radiant form {
+  padding: 20px 0;
+  margin: auto;
+  max-width: 250px;
+}
+
+
+.footer {
+    background: black;
+    padding: 2rem 0;
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+    text-align: center;
+    color: whitesmoke;
+}
