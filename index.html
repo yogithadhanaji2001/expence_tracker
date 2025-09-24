@@ -17,16 +17,16 @@
         crossorigin="anonymous"></script>
 </head>
 
-<body class=" position-relative bg-dark">
+<body class=" position-relative " style="background-color: #0f172a;">
     <div class="login-section position-absolute top-50 start-50 translate-middle  ">
-        <div class=" container  rounded-5 p-5 pt-5 media  bg-light"
-            style="background: #474347; background: linear-gradient(217deg, rgba(71, 67, 71, 1) 9%, rgba(240, 240, 240, 1) 100%);">
+        <div style="background-color: #1e293b;" class=" container  rounded-5 p-5 pt-5 media ">
             <div class="row ">
                 <div class="col-md-6 col-sm-12   border-end p-3 mobile-app">
 
                     <img src="./image/undraw_wallet_diag.png" class="d-block w-100" alt="...">
-                    <h1 style="color: #343532;" class="text-center mb-4 fw-semibold mt-3">Plan Ahead</h1>
-                    <p class="text-center text-body-secondary">Setup your budget for ech category so you in control </p>
+                    <h1 style="color: #f8fafc  " class="text-center  mb-4  mt-3">Planning Ahead</h1>
+                    <p style="color: #94a3b8;" class="text-center lh-base">Setup your budget for ech category so you in
+                        control </p>
 
                 </div>
                 <div class="col-md-6 col-sm-12    ">
@@ -39,21 +39,42 @@
                                 alt="">
 
                             <form action="" class=" " style="margin-top: 20%;">
-                                <input class="form-control mb-3" type="text" placeholder="Enter username">
-                                <input type="password" class="form-control  mb-3" placeholder="Enter Password">
-                                <a class=" nav-link mt-4 fs-6" href="">Forgot password?</a>
+                                <div>
+                                    <label for="email" class="mb-2 text-light">Email
+                                        address</label>
+
+                                    <input class="form-control mb-3" type="text" placeholder="">
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-2 mt-4">
+                                    <label class=" fs-6  text-light">Password</label>
+                                    <div>
+                                        <a style="color: #94a3b8" class=" text-decoration-none mt-4 fs-6" href="">Forgot
+                                            password?</a>
+
+                                    </div>
+
+                                </div>
+                                <input type="password" class="form-control  mb-3" placeholder="">
+
+                                <div class="text-light">
+                                    <input class="me-2" type="checkbox" > <label for="">Remember password</label>
+                                </div>
+
+                                <div class="d-flex justify-content-center align-items-center mt-5 mb-4 login ">
+                                    <button type="submit" class="btn btn-outline- rounded-5 w-100 "
+                                        style="background:#8b5cf6; color: white; width: 50%; ">Login </button>
+
+                                </div>
+
 
 
 
                             </form>
-                            <div class="d-flex justify-content-center align-items-center mt-3 mb-4 login">
-                                <button type="submit" class="btn btn-outline- rounded-5 "
-                                    style="background:#d8afaa; color: white; width: 50%; ">Login </button>
 
-                            </div>
-
-                            <p class="mt-2 text-center">Don't have an account? <a
-                                    class="text-decoration-none text-light" href="">Signup</a></p>
+                            <p class=" text-center text-light    ">
+                                Not a member?
+                                <a style="color: #94a3b8;" href="./signup.html" class="text-decoration-none ">Start a 14 day free trial</a>
+                            </p>
 
                         </div>
 
@@ -66,18 +87,18 @@
             </div>
         </div>
 
-        
+
 
     </div>
 
-<footer class="footer position-absolute top-100 start-50 translate-middle w-100">
+    <footer class="footer position-absolute top-100 start-50 translate-middle w-100">
         <div class="container">
             <p>© 2025 Yogitha Dhanaji. All rights reserved. Built with passion and modern web technologies.</p>
         </div>
     </footer>
 
 
-    
+
 
 
 </body>

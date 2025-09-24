@@ -14,9 +14,14 @@ body {
 
 }
 
+/* signin */
+
 .login-section {
 
   font: 1em sans-serif;
+
+  
+  
 
 
 }
@@ -47,7 +52,7 @@ body {
 .form-container {
   
   width: 300px;
-  height: 400px;
+  height: 450px;
   position: relative;
   /* text-align: center; */
   padding: 20px 0;
@@ -59,7 +64,7 @@ body {
 .form-radiant form {
   padding: 20px 0;
   margin: auto;
-  max-width: 250px;
+  max-width: 300px;
 }
 
 
@@ -70,3 +75,26 @@ body {
     text-align: center;
     color: whitesmoke;
 }
+
+
+h1 {
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-weight: bolder;
+}
+
+
+/* signup */
+
+
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    font-size: 1.5rem;
+}
+
+
+
